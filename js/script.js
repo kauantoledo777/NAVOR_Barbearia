@@ -1,42 +1,82 @@
-let slideAtual = 0;
-const slides = document.getElementById("slides");
-const imagens = slides.querySelectorAll("img");
-// seleciona o id do formulario
-const formulario = document.getElementById("form-agendamento");
-formulario.addEventListener('submit', async (event) => {
-   // prevenção de envio de formulario
-   event.preventDefault();
-   // 3. Captura os valores digitados
-   const dadosAgendamentos = {
-      especialista: document.getElementById('especialista').value,
-      escolhaData: document.getElementById('selecionar-data').value,
-      nome: document.getElementById('nome').value,
-      servico: document.getElementById('servico').value,
-      escolhaHora: document.getElementById('selecionar-horario').value,
-      telefone: document.getElementById('telefone').value
-   }
-   console.log('dados ok: ', dadosAgendamentos);
+const menu = document.querySelector(".menu");
+const navegacao = document.querySelector(".navegacao");
+
+function alternarMenu(aberto) {
+    menu.setAttribute("aria-expanded", String(aberto));
+    menu.textContent = aberto ? "Fechar ×" : "Menu ☰";
+    navegacao.classList.toggle("aberta", aberto);
+}
+
+menu.hidden = false;
+menu.addEventListener("click", () => alternarMenu(menu.getAttribute("aria-expanded") !== "true"));
+navegacao.addEventListener("click", () => alternarMenu(false));
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && navegacao.classList.contains("aberta")) {
+        alternarMenu(false);
+        menu.focus();
+    }
 });
-function mudarSlide(direcao) {
-    slideAtual += direcao;
-    // Se passar da última imagem, volta para a primeira
-    if (slideAtual >= imagens.length) {
-        slideAtual = 0;
+
+const porId = id => document.getElementById(id);
+
+document.querySelectorAll("[data-fechar]").forEach(botao => {
+    botao.addEventListener("click", () => botao.closest("dialog").close());
+});
+
+const filtros = document.querySelectorAll(".filtros button");
+const grupos = document.querySelectorAll("[data-grupo]");
+filtros.forEach((botao, indice) => {
+    botao.addEventListener("click", () => {
+        filtros.forEach(item => item.setAttribute("aria-pressed", String(item === botao)));
+        grupos.forEach(item => {
+            item.hidden = indice !== 0 && item.dataset.grupo !== botao.textContent;
+        });
+    });
+});
+
+const foto = porId("foto");
+if (foto) {
+    let atual;
+    function exibirFoto(botao) {
+        atual = botao;
+        const visiveis = [...grupos].filter(item => !item.hidden);
+        porId("ampliada").src = atual.querySelector("img").src;
+        porId("titulo-foto").textContent = (visiveis.indexOf(atual) + 1) + " / " +
+            visiveis.length + " · " + atual.querySelector("span").firstChild.textContent;
     }
-    // Se voltar antes da primeira, vai para a última
-    if (slideAtual < 0) {
-        slideAtual = imagens.length - 1;
+
+    function avancar(passo) {
+        const lista = [...grupos].filter(item => !item.hidden);
+        exibirFoto(lista[(lista.indexOf(atual) + passo + lista.length) % lista.length]);
     }
-    // Move as imagens horizontalmente
-    slides.style.transform = `translateX(-${slideAtual * 100}%)`;
+
+    grupos.forEach(botao => botao.addEventListener("click", () => {
+        exibirFoto(botao);
+        foto.showModal();
+    }));
+    porId("anterior").onclick = () => avancar(-1);
+    porId("proxima").onclick = () => avancar(1);
+    foto.onkeydown = evento => {
+        if (evento.key === "ArrowLeft") avancar(-1);
+        if (evento.key === "ArrowRight") avancar(1);
+    };
 }
-function mostrarAlerta() {
-    alert("Agendamento realizado com sucesso!");
-    window.location.reload();
-    document.getElementById('especialista').value = '';
-    document.getElementById('selecionar-data').value = '';
-    document.getElementById('nome').value = '';
-    document.getElementById('servico').value = '';
-    document.getElementById('selecionar-horario').value = '';
-    document.getElementById('telefone').value = '';
-}
+
+porId("copiar")?.addEventListener("click", async () => {
+    const endereco = porId("endereco");
+    try {
+        await navigator.clipboard.writeText(endereco.innerText.replaceAll("\n", ", "));
+        porId("aviso").textContent = "Endereço copiado.";
+    } catch {
+        window.getSelection().selectAllChildren(endereco);
+        porId("aviso").textContent = "Endereço selecionado. Use a opção Copiar do seu dispositivo.";
+    }
+});
+
+porId("abrir-mapa")?.addEventListener("click", evento => {
+    const mapa = document.querySelector(".mapa iframe");
+    mapa.src = mapa.dataset.src;
+    mapa.hidden = false;
+    evento.currentTarget.hidden = true;
+    mapa.focus();
+});
