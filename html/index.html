@@ -1,57 +1,112 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Início</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Início</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Início</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
-                <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
+                <a href="index.html" aria-current="page">Início</a>
+                <a href="sobre.html">Sobre nós</a>
                 <a href="equipe.html">Equipe</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html">Loja</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
         </div>
     </header>
-    <main class="conteudo">
+    <main>
         <section class="banner">
-            <p class="ano">EST. 2026</p>
-            <h2>
-                Seu Estilo.
-                <span>Nossa Precisão</span>
-            </h2>
-            <p class="descricao">
-                Uma experiência de barbearia criada
-                para homens que exigem mais.
-            </p>
-            <div class="botoes">
-                <a href="agendamento.html" aria-label="Agendar horário" class="botao">Agendar Horário</a>
-                <a href="sobre.html" aria-label="Conheça a NAVØR" class="botao">Conheça a NAVØR</a>
+            <div class="limite">
+                <p class="legenda">Barber &amp; Lounge · São Paulo</p>
+                <h1>Seu estilo.<br><em>Nossa precisão.</em></h1>
+                <p class="descricao">Corte, barba e cuidados com a pele na Penha. Escolha seu serviço e aproveite uma bebida por conta da casa.</p>
+                <div class="botoes">
+                    <a class="botao" href="agendamento.html">Agendar horário <span aria-hidden="true">↗</span></a>
+                    <a class="secundario" href="sobre.html">Conheça a NAVØR</a>
+                </div>
+            </div>
+        </section>
+        <section class="limite servicos">
+            <p class="legenda">Serviços</p>
+            <h2>Na cadeira da NAVØR</h2>
+            <div class="opcoes">
+                <a href="agendamento.html?servico=corte">
+                    <small>01</small>
+                    <h3>Corte de cabelo</h3>
+                    <p>Do social ao degradê, com acabamento pensado para o seu tipo de fio.</p>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a href="agendamento.html?servico=barba">
+                    <small>02</small>
+                    <h3>Barba</h3>
+                    <p>Definição do contorno e ajuste do volume para acompanhar o desenho do rosto.</p>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a href="agendamento.html?servico=corte-barba">
+                    <small>03</small>
+                    <h3>Corte + barba</h3>
+                    <p>Cabelo e barba na mesma visita, com uma transição suave nas costeletas.</p>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a href="agendamento.html?servico=tratamento">
+                    <small>04</small>
+                    <h3>Tratamento capilar</h3>
+                    <p>Cuidados com a textura e a hidratação dos fios.</p>
+                    <span aria-hidden="true">↗</span>
+                </a>
+                <a href="agendamento.html?servico=estetica">
+                    <small>05</small>
+                    <h3>Estética facial</h3>
+                    <p>Uma sessão dedicada à pele do rosto e à região da barba.</p>
+                    <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+        <section class="visita limite">
+            <img src="../img/navor_experiencia.webp" loading="lazy" alt="Poltronas e iluminação do lounge da NAVØR">
+            <div>
+                <p class="legenda">Antes do corte</p>
+                <h2>Chegue sem pressa</h2>
+                <p>Enquanto espera, escolha um café expresso, folheie um livro ou aproveite o Wi-Fi do lounge. Se tiver uma referência de corte, mostre ao seu barbeiro antes de começar.</p>
+                <a href="lounge.html">Conheça o lounge →</a>
             </div>
         </section>
     </main>
-    <footer>
-        <p>© 2026 NAVØR - Todos os direitos reservados.</p>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
+                </div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
+                </div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
 </body>
-
 </html>
