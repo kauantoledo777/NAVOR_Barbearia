@@ -1,112 +1,71 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Sobre Nós</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Sobre nós</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Sobre Nós</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html" aria-current="page">Sobre nós</a>
                 <a href="equipe.html">Equipe</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html">Loja</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
         </div>
     </header>
-    <main class="conteudo">
-        <section class="banner-sobre">
-            <h2 class="h2-sobre" s>Mais que uma barbearia,
-                <span class="span-sobre"> uma experiência única</span>
-            </h2>
-            <p class="p-sobre">
-                A NAVØR é uma barbearia que nasceu da paixão por oferecer uma experiência única aos homens que buscam
-                mais do que apenas
-                <br>
-                um corte de cabelo. Fundada em 2026, a NAVØR combina tradição e modernidade, proporcionando um ambiente
-                acolhedor e sofisticado.
-            </p>
-            <p class="p-sobre">
-                Com uma equipe de profissionais altamente qualificados, a NAVØR se dedica a entender as necessidades
-                individuais de cada cliente, oferecendo serviços<br> personalizados que vão além do simples corte de
-                cabelo.
-                Cada visita à NAVØR é
-                uma oportunidade de relaxar, se cuidar e sair com um visual impecável.
-            </p>
-        </section>
-        <section class="section-sobre">
-            <h2 class="h2-sobre">Nossos valores</h2>
-            <table class="table-sobre">
-                <tr>
-                    <th scope="col" class="th-color">01</th>
-                    <th scope="col" class="th-border">02</th>
-                    <th scope="col" class="th-color">03</th>
-                </tr>
-                <tr class="tr-valores-desc">
-                    <th scope="row">PRECISÃO</th>
-                    <th scope="row">EXCLUSIVIDADE</th>
-                    <th scope="row">EXCELÊNCIA</th>
-                </tr>
-                <tr class="tr-valores-desc">
-                    <th class="th-sobre" scope="row">Cada corte é executado com atenção aos detalhes, respeitando seu
-                        estilo e
-                        valorizando cada traço.</th>
-                    <th class="th-sobre" scope="row">Um atendimento pensado para você, com cuidado personalizado em cada
-                        etapa da
-                        experiência.</th>
-                    <th class="th-sobre" scope="row">Profissionais qualificados, técnicas apuradas e produtos
-                        selecionados para entregar
-                        um resultado de alto padrão.</th>
-                </tr>
-            </table>
-        </section>
-        <section class="section-sobre">
-            <h2 class="h2-sobre">O que nos torna únicos</h2>
-            <ul class='ul-sobre'>
-                <li><img src="../img/logo_atendimento.webp" alt="Atendimento Personalizado">
-                    <p>ATENDIMENTO PERSONALIZADO</p>
-                </li>
-                <li><img src="../img/logo_bebida.webp" alt="Bebida de Cortesia">
-                    <p>BEBIDA DE CORTESIA</p>
-                </li>
-                <li><img src="../img/logo_climatizado.webp" alt="Ambiente Climatizado">
-                    <p>AMBIENTE CLIMATIZADO</p>
-                </li>
-            </ul>
-            <ul class='ul-sobre'>
-                <li><img src="../img/logo_produtos.webp" alt="Produtos de Qualidade">
-                    <p>PRODUTOS PREMIUM</p>
-                </li>
-                <li><img src="../img/logo_profissionais_especializado.webp" alt="Profissionais Especializados">
-                    <p>PROFISSIONAIS ESPECIALIZADOS</p>
-                </li>
-                <li><img src="../img/NAVOR_experiencia_exclusiva.webp" alt="Experiência Exclusiva">
-                    <p>EXPERIÊNCIA EXCLUSIVA</p>
-                </li>
-            </ul>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Sobre nós</h1>
+            <p>Conheça a história da NAVØR e o cuidado por trás de cada corte.</p>
+        </header>
+        <section class="dupla">
+            <div class="informacoes">
+                <h2>A barbearia</h2>
+                <p>A NAVØR nasceu em 2026 na Penha. Reunimos corte, barba e cuidados com a pele em um salão com espaço para tomar um café antes do atendimento.</p>
+                <details><summary>Como escolhemos o corte</summary><p>Começamos pelas suas referências, pelo caimento dos fios e pelo tempo que você tem para se arrumar de manhã.</p></details>
+                <details><summary>Acabamento e manutenção</summary><p>Conferimos a nuca, as costeletas e o contorno da barba. Depois, mostramos como reproduzir o penteado em casa.</p></details>
+                <details><summary>Antes do atendimento</summary><p>Se chegar cedo, aproveite as poltronas, o Wi-Fi e a bebida de cortesia no <a href="lounge.html">lounge</a>.</p></details>
+                <a class="botao" href="equipe.html">Conhecer a equipe ↗</a>
+            </div>
+            <img class="editorial" src="../img/barbeiros_cortando.webp" alt="Equipe da NAVØR atendendo no salão">
         </section>
     </main>
-    <footer>
-        <p class="p-sobre1">© 2026 NAVØR - Todos os direitos reservados.</p>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
+                </div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
+                </div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
 </body>
-
 </html>

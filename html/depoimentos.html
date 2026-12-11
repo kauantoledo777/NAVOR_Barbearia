@@ -1,92 +1,103 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NAVØR | Depoimentos</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Depoimentos</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre nós</a>
                 <a href="equipe.html">Equipe</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html">Loja</a>
+                <a href="depoimentos.html" aria-current="page">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
         </div>
     </header>
-    <main>
-        <section class="frase-depoimentos">
-            <h2>Quem vem
-                <span>Sempre volta</span>
-            </h2>
-        </section>
-        <section>
-            <div class="depoimentos">
-                <div class="card">
-                    <h3>Recomendo a todos.</h3>
-                    <p>Melhor barbearia masculina da região, e não há o que se dizer contra o estabelecimento, serviço e
-                        muito menos sobre os profissionais! Recomendo a todos que conheço!</p>
-                    <div class="estrelas">★★★★★</div>
-                    <div class="autor">Leonardo Dantas</div>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Depoimentos</h1>
+            <p>Veja o que os clientes contam sobre o atendimento na NAVØR.</p>
+        </header>
+        <div class="depoimentos">
+            <div class="card">
+                <h2>Recomendo a todos.</h2>
+                <p>Melhor barbearia masculina da região, e não há o que se dizer contra o estabelecimento, serviço e
+                    muito menos sobre os profissionais! Recomendo a todos que conheço!</p>
+                <div class="estrelas">★★★★★</div>
+                <div class="autor">Leonardo Dantas</div>
+            </div>
+            <div class="card">
+                <h2>Atendimento incrível!</h2>
+                <p>Quero agradecer pelo atendimento incrível do Valeriano! Sua atenção e cuidado realmente fizeram a
+                    diferença, me deixando super tranquilo e confortável durante o procedimento. O resultado ficou
+                    excelente, e fico feliz em dizer adeus às máquinas e giletes haha. Recomendo muito o seu
+                    trabalho!</p>
+                <div class="estrelas">★★★★★</div>
+                <div class="autor">André Oliveira</div>
+            </div>
+            <div class="card">
+                <h2>Profissionais zelosos.</h2>
+                <p>Ambiente super acolhedor, serviço impecável e uma cordialidade sem igual. Sem contar os
+                    profissionais extremamente zelosos e responsáveis. Recomendo a Toro.</p>
+                <div class="estrelas">★★★★★</div>
+                <div class="autor">Jorge Vagner</div>
+            </div>
+            <div class="card">
+                <h2>Pontualidade.</h2>
+                <p>Ótimo espaço, excelentes profissionais, pontualidade, ótima localização! Recomendadíssimo!</p>
+                <div class="estrelas">★★★★★</div>
+                <div class="autor">Fabio Meira</div>
+            </div>
+            <div class="card">
+                <h2>Disposição para te atender.</h2>
+                <p>Lugar maravilhoso e profissionais baita qualificados e sempre a disposição para te atender.</p>
+                <div class="estrelas">★★★★★</div>
+                <div class="autor">Anderson Fernandes</div>
+            </div>
+            <div class="card">
+                <h2>Horários diferenciados.</h2>
+                <p>Atendimento excelente, com horários diferenciados e boa estrutura.</p>
+                <div class="estrelas">★★★★★</div>
+                <div class="autor">André Romanelli</div>
+            </div>
+        </div>
+    </main>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
                 </div>
-                <div class="card">
-                    <h3>Atendimento incrível!</h3>
-                    <p>Quero agradecer pelo atendimento incrível do Valeriano! Sua atenção e cuidado realmente fizeram a
-                        diferença, me deixando super tranquilo e confortável durante o procedimento. O resultado ficou
-                        excelente, e fico feliz em dizer adeus às máquinas e giletes haha. Recomendo muito o seu
-                        trabalho!</p>
-                    <div class="estrelas">★★★★★</div>
-                    <div class="autor">André Oliveira</div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
                 </div>
-                <div class="card">
-                    <h3>Profissionais zelosos.</h3>
-                    <p>Ambiente super acolhedor, serviço impecável e uma cordialidade sem igual. Sem contar os
-                        profissionais extremamente zelosos e responsáveis. Recomendo a Toro.</p>
-                    <div class="estrelas">★★★★★</div>
-                    <div class="autor">Jorge Vagner</div>
-                </div>
-                <div class="card-baixo">
-                    <h3>Pontualidade.</h3>
-                    <p>Ótimo espaço, excelentes profissionais, pontualidade, ótima localização! Recomendadíssimo!</p>
-                    <div class="estrelas">★★★★★</div>
-                    <div class="autor">Fabio Meira</div>
-                </div>
-                <div class="card-baixo">
-                    <h3>Disposição para te atender.</h3>
-                    <p>Lugar maravilhoso e profissionais baita qualificados e sempre a disposição para te atender.</p>
-                    <div class="estrelas">★★★★★</div>
-                    <div class="autor">Anderson Fernandes</div>
-                </div>
-                <div class="card-baixo">
-                    <h3>Horários diferenciados.</h3>
-                    <p>Atendimento excelente, com horários diferenciados e boa estrutura.</p>
-                    <div class="estrelas">★★★★★</div>
-                    <div class="autor">André Romanelli</div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
                 </div>
             </div>
-        </section>
-    </main>
-    <footer>
-        <p>© 2026 NAVØR - Todos os direitos reservados.</p>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
 </body>
-
 </html>

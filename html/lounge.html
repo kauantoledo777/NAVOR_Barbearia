@@ -1,70 +1,71 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Lounge</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Lounge</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
 </head>
-
 <body>
-    <header>
-        <header class="cabecalho">
-            <div class="cabecalho-container">
-                <div class="identidade-navor">
-                    <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                            class="logo-navor"></a>
-                    <h1 class="titulo">NAVØR
-                        <span>| Lounge</span>
-                    </h1>
-                </div>
-                <nav class="navegacao" aria-label="Navegação principal">
-                    <a href="index.html">Início</a>
-                    <a href="sobre.html">Sobre Nós</a>
-                    <a href="loja.html">Loja</a>
-                    <a href="lounge.html">Lounge</a>
-                    <a href="galeria.html">Galeria</a>
-                    <a href="contato.html">Contato</a>
-                    <a href="localizacao.html">Localização</a>
-                    <a href="depoimentos.html">Depoimentos</a>
-                    <a href="agendamento.html">Agendamento</a>
-                    <a href="equipe.html">Equipe</a>
-                </nav>
-            </div>
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="equipe.html">Equipe</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="lounge.html" aria-current="page">Lounge</a>
+                <a href="loja.html">Loja</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
+            </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
+        </div>
+    </header>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Lounge</h1>
+            <p>Conheça o espaço e escolha uma bebida de cortesia para a sua visita.</p>
         </header>
-        <main class="conteudo">
-            <section class="banner-lounge">
-                <div class="titulo-lounge">
-                    <h2>Bem-vindo ao Lounge NAVØR</h2>
+        <section class="dupla">
+            <div class="informacoes">
+                <h2>Carta de bebidas</h2>
+                <p>Enquanto espera, acomode-se nas poltronas, escolha uma leitura ou use o Wi-Fi. Peça uma das bebidas abaixo na recepção.</p>
+                <details><summary>Café expresso</summary><p>Servido em uma dose curta, com aroma intenso. Uma boa escolha para acompanhar a leitura antes do corte.</p></details>
+                <details><summary>Água gelada</summary><p>Uma opção simples para se refrescar enquanto aguarda seu horário.</p></details>
+                <details><summary>Whisky single malt · 18+</summary><p>Uma dose servida pura ou com gelo, exclusiva para maiores de 18 anos. Se for dirigir, prefira uma opção sem álcool.</p></details>
+                <a class="botao" href="agendamento.html">Agendar horário ↗</a>
+            </div>
+            <img class="editorial" src="../img/lounge.jpeg" alt="Poltronas e mesa de bebidas do lounge da NAVØR">
+        </section>
+    </main>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
                 </div>
-                <div class="descricao-lounge">
-                    <p>
-                        Um espaço exclusivo para relaxar e desfrutar de momentos de conforto e
-                        estilo. Aqui, você encontrará um ambiente acolhedor, perfeito para socializar, ler ou
-                        simplesmente
-                        relaxar enquanto espera pelo seu atendimento.
-                    </p>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
                 </div>
-                <section class="servicos-lounge">
-                    <br>
-                    <br>
-                    <div class="titulo-servicos">
-                        <h2>Serviços Disponíveis</h2>
-                    </div>
-                    <ul class="lista-servicos">
-                        <li>Área de espera confortável com sofás e poltronas</li>
-                        <li>Revistas e livros para leitura</li>
-                        <li>Bebidas e snacks disponíveis</li>
-                        <li>Wi-Fi gratuito para nossos clientes</li>
-                        <li>TV com programação variada</li>
-                    </ul>
-                </section>
-            </section>
-        </main>
-        <footer>
-            <p>© 2026 NAVØR - Todos os direitos reservados.</p>
-        </footer>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
+    </footer>
 </body>
-
 </html>

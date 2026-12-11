@@ -1,73 +1,73 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Galeria</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Galeria</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Galeria</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre nós</a>
                 <a href="equipe.html">Equipe</a>
+                <a href="galeria.html" aria-current="page">Galeria</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html">Loja</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
         </div>
     </header>
-    <main>
-        <section>
-            <br>
-            <div class="titulo-galeria">
-                <h2>Galeria de Estilos</h2>
-            </div>
-            <div class="descricao-galeria">
-                <p>
-                    Explore os detalhes, cortes impecáveis, barbas desenhadas com maestria geométrica e a atmosfera
-                    incomparável criada em nosso atelier premium.
-                </p>
-            </div>
-            <br>
-            <!-- imagem com efeito carrosel -->
-            <figure class="galeria">
-                <button class="anterior" onclick="mudarSlide(-1)">
-                    &#10094;
-                </button>
-                <div class="carrossel">
-                    <div class="slides" id="slides">
-                        <img src="../img/foto_corte_1.webp" alt="Atendimento">
-                        <img src=" ../img/foto_corte_2.webp" alt="Atendimento">
-                        <img src=" ../img/foto_produtos.webp" alt="Produtos">
-                        <img src=" ../img/foto_fundo_bebida.webp" alt="Porfissionais">
-                    </div>
-                </div>
-                <button class="proximo" onclick="mudarSlide(1)">
-                    &#10095;
-                </button>
-            </figure>
-        </section>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Galeria</h1>
+            <p>Explore o salão e os atendimentos. Selecione uma foto para ampliar.</p>
+        </header>
+        <div class="filtros" role="group" aria-label="Filtrar por categoria"><button aria-pressed="true">Todas</button><button aria-pressed="false">Atendimento</button><button aria-pressed="false">Ambiente</button></div>
+        <div class="mosaico">
+            <button data-grupo="Atendimento" aria-haspopup="dialog"><img src="../img/foto_corte_1.webp" alt=""><span>Corte na tesoura <b aria-hidden="true">↗</b></span></button>
+            <button data-grupo="Atendimento" aria-haspopup="dialog"><img src="../img/foto_corte_2.webp" alt=""><span>Desenho da barba <b aria-hidden="true">↗</b></span></button>
+            <button data-grupo="Ambiente" aria-haspopup="dialog"><img src="../img/navor_fundo.webp" alt=""><span>O salão da Penha <b aria-hidden="true">↗</b></span></button>
+            <button data-grupo="Atendimento" aria-haspopup="dialog"><img src="../img/foto_produtos.webp" alt=""><span>Produtos e finalização <b aria-hidden="true">↗</b></span></button>
+            <button data-grupo="Atendimento" aria-haspopup="dialog"><img src="../img/barbeiros_cortando.webp" alt=""><span>A equipe em ação <b aria-hidden="true">↗</b></span></button>
+            <button data-grupo="Ambiente" aria-haspopup="dialog"><img src="../img/foto_fundo_bebida.webp" alt=""><span>Uma pausa no lounge <b aria-hidden="true">↗</b></span></button>
+        </div>
+        <dialog id="foto" aria-labelledby="titulo-foto">
+            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+            <img id="ampliada" alt=""><div class="controle"><button aria-label="Foto anterior" id="anterior">←</button><h2 id="titulo-foto" aria-live="polite"></h2><button id="proxima" aria-label="Próxima foto">→</button></div>
+        </dialog>
     </main>
-    <footer>
-        <p>© 2026 NAVØR - Todos os direitos reservados.</p>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
+                </div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
+                </div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
-    <script src="../js/script.js"></script>
 </body>
-
 </html>
