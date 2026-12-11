@@ -1,117 +1,104 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Agendamento</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Agendamento</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
+    <script defer src="../js/agendamento.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Agendamento</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre nós</a>
                 <a href="equipe.html">Equipe</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html">Loja</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html" aria-current="page">Agendar ↗</a>
         </div>
     </header>
-    <main class="conteudo2">
-        <section class="banner-agendamento">
-            <div class="container-ag">
-                <h2 class="titulo-agendamento">Agende seu horário</h2>
-                <p class="p-agendamento">Escolha seu especialista, os rituais de sua preferência e reserve seu momento
-                    de desconexão e estilo
-                    no
-                    atelier NAVØR.
-                </p>
-                <form class="form-agendamento" id="form-agendamento" method="post"
-                    onsubmit="mostrarAlerta(); return false;">
-                    <label class="texto-especialista">
-                        Escolha seu especialista:
-                    </label>
-                    <select name="especialista" id="especialista" required class="sel-especialista">
-                        <option value="especialista" disabled selected>Selecione seu especialista</option>
-                        <option value="especialista1">Kauan Toledo</option>
-                        <option value="especialista2">Erisclecio Araujo</option>
-                        <option value="especialista3">Enzo</option>
-                        <option value="especialista4">Matheus</option>
-                        <option value="especialista5">Pamela</option>
-                        <option value="especialista6">Daniel</option>
-                        <option value="especialista7">Gabriel</option>
-                        <option value="especialista8">Guilherme Elder</option>
-                        <option value="especialista9">Guilherme Carlos</option>
-                    </select>
-                    <div class="container-data">
-                        <label for="selecionar-data" class="texto-label">
-                            Selecione a Data desejada:
-                        </label>
-                        <input type="date" name="data" id="selecionar-data" required class="select-data">
-                    </div>
-                    <label for="nome" class="texto-label">
-                        Coloque seu nome completo:
-                    </label>
-                    <input type="text" id="nome" name="nome" required>
-                    <label for="servico" class="texto-label">
-                        Selecione o serviço desejado:
-                    </label>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Agendamento</h1>
+            <p>Escolha o serviço, a data e o horário. Você pode revisar tudo antes de confirmar.</p>
+        </header>
+        <div class="dupla reserva">
+            <form id="form-agendamento" class="painel" method="dialog">
+                <h2>Dados da visita</h2>
+                <p>Simulação de portfólio. Use dados fictícios.</p>
+                <label>Serviço
                     <select name="servico" id="servico">
-                        <option value="corte">Corte de Cabelo</option>
-                        <option value="barba">Barba</option>
-                        <option value="corte-barba">Corte + Barba</option>
-                        <option value="tratamento">Tratamento Capilar</option>
-                        <option value="estetica">Estética facial + cuidados com a pele</option>
+                        <option value="corte" data-min="45" data-info="Corte na tesoura ou máquina, acabamento e finalização.">Corte de cabelo</option>
+                        <option value="barba" data-min="30" data-info="Ajuste do volume e definição do contorno da barba.">Design de barba</option>
+                        <option value="corte-barba" data-min="75" data-info="Corte, desenho da barba e acabamento das costeletas.">Corte + barba</option>
+                        <option value="tratamento" data-min="40" data-info="Avaliação dos fios, lavagem e hidratação capilar.">Tratamento capilar</option>
+                        <option value="estetica" data-min="30" data-info="Limpeza e hidratação da pele do rosto.">Estética facial</option>
                     </select>
-                    <div class="container-horario">
-                        <label for="selecionar-horario" class="texto-label">
-                            Selecione o horário desejado:
-                        </label>
-                        <input type="time" name="horario" id="selecionar-horario" class="select-hora">
-                    </div>
-                    <label for="telefone" class="texto-label">
-                        Seu telefone para contato:
-                    </label>
-                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 98765-4321" required>
-                    <button type="submit" aria-label="Confirmar agendamento">Agendar</button>
-                </form>
-            </div>
-            <div class="container-momento">
-                <h2 class="titulo-agendamento">Seu Momento NAVØR</h2>
-                <p class="p-agendamento">O agendamento garante atendimento privativo e sem atrasos. Todas as sessões
-                    incluem café
-                    expresso
-                    gourmet ou uma dose cortesia de Single Malt Whisky como ritual de boas-vindas.</p>
-                <div width="100%" class="ag-linha"></div>
-                <span class="texto-label">Local de Atendimento</span>
-                <p class="p-agendamento">
-                    R. Caquito, 347 - Vila Sao Geraldo, São Paulo - SP
-                </p>
-                <span class="texto-label">Dúvidas ou Reagendamentos?</span>
-                <span class="texto-label">WhatsApp: (11) 99999-8888</span>
-            </div>
-            </div>
-        </section>
+                </label>
+                <label>Preferência de atendimento
+                    <select name="preferencia"><option>Sem preferência</option><option>Quero orientação de estilo</option><option>Já tenho uma referência</option><option>Prefiro um atendimento silencioso</option></select>
+                </label>
+                <div class="campos">
+                    <label>Data<input type="date" name="data" required></label>
+                    <label>Horário<select name="horario" required><option value="">Escolha</option></select></label>
+                </div>
+                <label>Nome completo<input name="nome" placeholder="Seu nome" required maxlength="80" pattern=".*\S.*"></label>
+                <label>Telefone com DDD<input type="tel" name="telefone" placeholder="(11) 90000-0000" maxlength="15" required></label>
+                <button class="botao" aria-haspopup="dialog">Revisar agendamento ↗</button>
+                <p role="status"></p>
+            </form>
+            <aside class="painel resumo" aria-label="Resumo do serviço">
+                <img src="../img/navor_fundo.webp" alt="Interior do salão da NAVØR">
+                <div aria-live="polite">
+                    <h2 id="escolha"></h2>
+                    <p id="detalhe"></p>
+                    <strong id="duracao"></strong>
+                </div>
+                <a href="localizacao.html">Rua Caquito, 347 · São Paulo ↗</a>
+            </aside>
+        </div>
+        <dialog id="revisao" aria-labelledby="titulo-revisao">
+            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+            <p class="legenda">Agendamento</p>
+            <h2 id="titulo-revisao">Confira sua visita</h2>
+            <dl></dl>
+            <p>A confirmação é demonstrativa. Nenhum dado será enviado.</p>
+            <div class="botoes"><button data-fechar class="secundario">Editar</button><button id="confirmar" class="botao">Confirmar simulação</button></div>
+        </dialog>
     </main>
-    <footer>
-        <p>© 2026 NAVØR - Todos os direitos reservados.</p>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
+                </div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
+                </div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
-    <script src="../js/script.js"></script>
 </body>
-
 </html>

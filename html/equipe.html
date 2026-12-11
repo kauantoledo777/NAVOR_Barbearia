@@ -1,110 +1,86 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Equipe</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Equipe</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Equipe</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="equipe.html" aria-current="page">Equipe</a>
                 <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html">Loja</a>
                 <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
-                <a href="equipe.html">Equipe</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
         </div>
     </header>
-    <main>
-        <section class="equipe">
-            <h2 class="titulo-equipe">Nossa Equipe</h2>
-            <div class="equipe-container">
-                <article class="barbeiros">
-                    <img src="../img/kauan.jpg" alt="Barbeiro Kauan">
-                    <h2>Kauan Toledo</h2>
-                    <p>
-                        Especialista em cortes modernos e desenhos na máquina.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/araujo.jpeg" alt="Barbeiro Erisclecio Araujo">
-                    <h2>Erisclecio Araujo</h2>
-                    <p>
-                        Especialista em cortes clássicos e acabamento na navalha.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/enzo.jpeg" alt="Barbeiro Enzo">
-                    <h2>Enzo</h2>
-                    <p>
-                        Especialista em barba e barboterapia.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/matheus.jpeg" alt="Barbeiro Matheus">
-                    <h2>Matheus</h2>
-                    <p>
-                        Especialista em cortes sociais e executivos.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/pamela.jpeg" alt="Barbeira Pamela">
-                    <h2>Pamela</h2>
-                    <p>
-                        Especialista em estética facial e cuidados com a pele.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/daniel.jpeg" alt="Barbeiro Daniel">
-                    <h2>Daniel</h2>
-                    <p>
-                        Especialista em degradês e cortes modernos.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/gabriel.jpeg" alt="Barbeiro Gabriel">
-                    <h2>Gabriel</h2>
-                    <p>
-                        Especialista em estilo old money e tratamentos capilares.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/guilherme_elder.jpeg" alt="Barbeiro Guilherme Elder">
-                    <h2>Guilherme Elder</h2>
-                    <p>
-                        Especialista em cortes estilizados e design capilar.
-                    </p>
-                </article>
-                <article>
-                    <img src="../img/guilherme_carlos.jpeg" alt="Barbeiro Guilherme Carlos">
-                    <h2>Guilherme Carlos</h2>
-                    <p>
-                        Especialista em cortes clássicos, degradês e barba.
-                    </p>
-                </article>
-            </div>
-        </section>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Equipe</h1>
+            <p>Escolha uma especialidade para começar seu agendamento.</p>
+        </header>
+        <div class="perfis">
+            <article>
+                <img src="../img/barbeiro_1.webp" alt="">
+                <div><h2>Cortes clássicos</h2><p>Tesoura, risca lateral e acabamento suave para quem prefere manter o comprimento.</p>
+                    <a href="agendamento.html?servico=corte">Agendar ↗</a>
+                </div>
+            </article>
+            <article>
+                <img src="../img/barbeiro_2.webp" alt="">
+                <div><h2>Corte e barba</h2><p>O degradê encontra a barba em uma transição contínua, das têmporas ao maxilar.</p>
+                    <a href="agendamento.html?servico=corte-barba">Agendar ↗</a>
+                </div>
+            </article>
+            <article>
+                <img src="../img/barbeiro_3.webp" alt="">
+                <div><h2>Design de barba</h2><p>Definição de linhas e ajuste de volume, respeitando o sentido de crescimento dos fios.</p>
+                    <a href="agendamento.html?servico=barba">Agendar ↗</a>
+                </div>
+            </article>
+            <article>
+                <img src="../img/barbeiro_4.webp" alt="">
+                <div><h2>Cuidado capilar</h2><p>Escolha de produtos e orientação de rotina de acordo com a textura do cabelo.</p>
+                    <a href="agendamento.html?servico=tratamento">Agendar ↗</a>
+                </div>
+            </article>
+        </div>
     </main>
-    <footer>
-        <p>© 2026 NAVØR - Todos os direitos reservados.</p>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
+                </div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
+                </div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
 </body>
-
 </html>
