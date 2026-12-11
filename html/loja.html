@@ -1,199 +1,144 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <title>NAVØR | Loja</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/style.css">
+    <title>NAVØR | Loja</title>
+    <link rel="stylesheet" href="../css/navor.css">
+    <script defer src="../js/navor.js"></script>
+    <script defer src="../js/loja.js"></script>
 </head>
-
 <body>
-    <header class="cabecalho">
-        <div class="cabecalho-container">
-            <div class="identidade-navor">
-                <a href="../html/index.html"><img src="../img/logo_navor_ok.webp" alt="Logo da NAVØR"
-                        class="logo-navor"></a>
-                <h1 class="titulo">NAVØR
-                    <span>| Loja</span>
-                </h1>
-            </div>
-            <nav class="navegacao" aria-label="Navegação principal">
+    <header class="cabecalho" id="topo">
+        <div class="limite barra">
+            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
+            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <nav class="navegacao" id="principal" aria-label="Principal">
                 <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre Nós</a>
-                <a href="loja.html">Loja</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="contato.html">Contato</a>
-                <a href="localizacao.html">Localização</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="agendamento.html">Agendamento</a>
+                <a href="sobre.html">Sobre nós</a>
                 <a href="equipe.html">Equipe</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="lounge.html">Lounge</a>
+                <a href="loja.html" aria-current="page">Loja</a>
+                <a href="depoimentos.html">Depoimentos</a>
+                <a href="localizacao.html">Localização</a>
             </nav>
+            <a class="botao" href="agendamento.html">Agendar ↗</a>
         </div>
     </header>
-    <main>
-        <section>
-            <h2 class="h2-loja">
-                Alguns itens indispensáveis que você precisa adiquirir para manter a <span class="span-loja">qualidade Premium</span> no seu cabelo e
-                barba.
-            </h2>
-            <table class="table-loja">
-                <tr>
-                    <th>
-                        <img src="../img/produto_pomada_modeladora.png" alt="prdouto_pomada_modeladora"
-                            class="imgProduto">
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>A Plus Ultra - fixação Forte é uma pomada que vai deixar seu penteado<br>inquebravel pelo
-                            resto do dia<br>esta é a pomada que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 70,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-            <table class="table-loja">
-                <tr>
-                    <th><img src="../img/produto_aspecto_seco.png" alt="produto_aspecto_seco" class="imgProduto"></th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>A Plus Ultra - aspecto seco é uma pomada que vai deixar seu penteado<br>com aspecto natural
-                            mas com a firmeza do gel<br>esta é a pomada que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 70,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-            <table class="table-loja">
-                <tr>
-                    <th><img src="../img/produto_oleo.png" alt="produto_oleo" class="imgProduto"></th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>O Oléo para barba - Cuidado necessário é um óleo pra sua barba que promete<br>deixa-lá
-                            hidratada e macia pelo resto do dia<br>este é o óleo que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 80,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-            <table class="table-loja">
-                <tr>
-                    <th><img src="../img/produto_shampoo.png" alt="produto_shampoo" class="imgProduto"></th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>o Shampoo - Navor é um shampoo que vai deixar seu penteado<br>melhor hidratado e
-                            vitaminado<br>esta é o shampoo que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 100,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-            <table class="table-loja">
-                <tr>
-                    <th><img src="../img/produto_condicionador.png" alt="produto_condicionador" class="imgProduto">
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>o Condicionador - Navor é um condicionador que vai deixar seu penteado<br>melhor hidratado e
-                            vitaminado que outros<br>esta é o condicionador que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 100,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-            <table class="table-loja">
-                <tr>
-                    <th><img src="../img/kit-navor-1.png" alt="kit-navor-1" class="imgProduto"></th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>o Kit-Navor 1 acompanhará shampoo + condicionador<br>oferecendo por um valor mais em
-                            conta<br>os itens que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 155,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-            <table class="table-loja">
-                <tr>
-                    <th><img src="../img/kit-navor-2.png" alt="kit-navor-2" class="imgProduto"></th>
-                </tr>
-                <tr>
-                    <th>
-                        <p>o Kit-Navor 2 acompanhará shampoo + condicionador + oléo pra barba ou Plus
-                            Ultra<br>oferecendo por um valor mais em conta<br>os itens que você procura.</p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <p><span class="span-loja">R$ 270,00</span></p>
-                    </th>
-                </tr>
-                <tr>
-                    <th>
-                        <form><input type="button" value="comprar"></form>
-                    </th>
-                </tr>
-            </table>
-        </section>
+    <main class="limite interna">
+        <header class="intro">
+            <h1>Loja</h1>
+            <p>Escolha produtos para cabelo e barba com retirada na barbearia.</p>
+        </header>
+        <div class="ferramentas"><div class="filtros" role="group" aria-label="Filtrar por categoria"><button aria-pressed="true">Todos</button><button aria-pressed="false">Cabelo</button><button aria-pressed="false">Barba</button><button aria-pressed="false">Kits</button></div><button class="secundario" id="sacola" aria-haspopup="dialog">Sacola (0)</button></div>
+        <div class="produtos">
+            <article data-grupo="Cabelo" data-preco="70">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_pomada_modeladora.png"></div>
+                <small>Cabelo</small><h2>Fixação forte</h2><p>Pomada Plus Ultra para penteados estruturados e fios no lugar.</p>
+                <div class="preco"><strong>R$ 70,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Fixação forte">Comprar</button></div>
+            </article>
+            <article data-grupo="Barba" data-preco="80">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_oleo.png"></div>
+                <small>Barba</small><h2>Óleo para barba</h2><p>Para amaciar os fios e facilitar o desembaraço da barba.</p>
+                <div class="preco"><strong>R$ 80,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Óleo para barba">Comprar</button></div>
+            </article>
+            <article data-grupo="Kits" data-preco="155">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/kit-navor-1.png"></div>
+                <small>Kits</small><h2>Kit NAVØR 01</h2><p>Shampoo e condicionador para a rotina diária.</p>
+                <div class="preco"><strong>R$ 155,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit NAVØR 01">Comprar</button></div>
+            </article>
+            <article data-grupo="Cabelo" data-preco="70">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
+                <small>Cabelo</small><h2>Efeito seco</h2><p>Pomada Plus Ultra para dar textura com acabamento fosco.</p>
+                <div class="preco"><strong>R$ 70,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Efeito seco">Comprar</button></div>
+            </article>
+            <article data-grupo="Cabelo" data-preco="100">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_shampoo.png"></div>
+                <small>Cabelo</small><h2>Shampoo NAVØR</h2><p>Limpeza dos fios e do couro cabeludo antes da hidratação.</p>
+                <div class="preco"><strong>R$ 100,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Shampoo NAVØR">Comprar</button></div>
+            </article>
+            <article data-grupo="Cabelo" data-preco="100">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_condicionador.png"></div>
+                <small>Cabelo</small><h2>Condicionador NAVØR</h2><p>Ajuda a desembaraçar e a suavizar os fios após a lavagem.</p>
+                <div class="preco"><strong>R$ 100,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Condicionador NAVØR">Comprar</button></div>
+            </article>
+            <article data-grupo="Kits" data-preco="270" data-opcoes="Óleo para barba|Pomada de fixação forte|Pomada de efeito seco">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/kit-navor-2.png"></div>
+                <small>Kits</small><h2>Kit NAVØR 02</h2><p>Shampoo e condicionador com óleo de barba ou pomada à sua escolha.</p>
+                <div class="preco"><strong>R$ 270,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit NAVØR 02">Comprar</button></div>
+            </article>
+            <article data-grupo="Kits" data-preco="125">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_pomada_modeladora.png"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
+                <small>Kits</small><h2>Dupla de styling</h2><p>Alterne entre a fixação forte e o efeito seco das duas pomadas Plus Ultra.</p>
+                <div class="preco"><strong>R$ 125,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Dupla de styling">Comprar</button></div>
+            </article>
+            <article data-grupo="Kits" data-preco="135">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_oleo.png"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
+                <small>Kits</small><h2>Kit Barba & Estilo</h2><p>Óleo para barba e pomada de efeito seco para um visual natural.</p>
+                <div class="preco"><strong>R$ 135,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit Barba & Estilo">Comprar</button></div>
+            </article>
+            <article data-grupo="Barba" data-preco="140">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_oleo.png"><img loading="lazy" alt="" src="../img/produto_oleo.png"></div>
+                <small>Barba</small><h2>Dupla de óleos</h2><p>Dois frascos de óleo para deixar um em casa e levar o outro na viagem.</p>
+                <div class="preco"><strong>R$ 140,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Dupla de óleos">Comprar</button></div>
+            </article>
+            <article data-grupo="Kits" data-preco="150">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_shampoo.png"><img loading="lazy" alt="" src="../img/produto_pomada_modeladora.png"></div>
+                <small>Kits</small><h2>Kit Corte Clássico</h2><p>Shampoo NAVØR e pomada de fixação forte para modelar o penteado.</p>
+                <div class="preco"><strong>R$ 150,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit Corte Clássico">Comprar</button></div>
+            </article>
+            <article data-grupo="Kits" data-preco="225">
+                <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_shampoo.png"><img loading="lazy" alt="" src="../img/produto_condicionador.png"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
+                <small>Kits</small><h2>Kit Essencial</h2><p>Shampoo, condicionador e pomada de efeito seco para a rotina completa.</p>
+                <div class="preco"><strong>R$ 225,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit Essencial">Comprar</button></div>
+            </article>
+        </div>
+        <dialog id="produto" aria-labelledby="titulo-produto">
+            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+            <div id="imagem-produto"></div>
+            <h2 id="titulo-produto"></h2><p id="descricao-produto"></p>
+            <label hidden>Escolha o complemento<select id="variante"></select></label>
+            <div class="preco"><div class="controle"><button aria-label="Diminuir quantidade" id="menos">−</button><output id="quantidade">1</output><button aria-label="Aumentar quantidade" id="mais">+</button></div><strong id="subtotal"></strong></div>
+            <button class="botao" id="adicionar">Adicionar à sacola</button>
+        </dialog>
+        <dialog id="pedido" aria-labelledby="titulo-pedido">
+            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+            <h2 id="titulo-pedido">Sua sacola</h2>
+            <div id="itens"></div>
+            <div class="preco"><span>Total</span><strong id="total"></strong></div>
+            <p>Retirada na Rua Caquito, 347. Esta compra é uma simulação, sem cobrança ou envio de pedido.</p>
+            <div class="botoes"><button data-fechar class="secundario">Continuar comprando</button><button class="botao" id="finalizar">Simular compra</button></div>
+        </dialog>
+        <dialog id="conclusao" aria-labelledby="titulo-conclusao">
+            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+            <p class="legenda">Loja NAVØR</p><h2 id="titulo-conclusao">Simulação concluída</h2><p></p><button class="botao" data-fechar>Voltar à loja</button>
+        </dialog>
     </main>
-    <footer>
-        <p>© 2026 NAVØR - Todos os direitos reservados.</p>
+    <footer id="contato" tabindex="-1">
+        <div class="limite">
+            <div class="rodape">
+                <div>
+                    <h2>Contato</h2>
+                    <p>WhatsApp · (11) 99999-8888</p>
+                    <small>Número demonstrativo</small>
+                </div>
+                <div>
+                    <h3>Onde estamos</h3>
+                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
+                    <a href="localizacao.html">Ver no mapa ↗</a>
+                </div>
+                <div>
+                    <h3>Planeje sua visita</h3>
+                    <a href="equipe.html">Conheça a equipe</a>
+                    <a href="agendamento.html">Agendar horário ↗</a>
+                </div>
+            </div>
+            <div class="creditos">
+                <small>© 2026 NAVØR Barber &amp; Lounge</small>
+                <a href="#topo">Voltar ao topo ↑</a>
+            </div>
+        </div>
     </footer>
 </body>
-
 </html>
