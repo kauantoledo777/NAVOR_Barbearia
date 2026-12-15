@@ -3,142 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pomadas, óleos, shampoos e kits NAVØR.">
+    <meta name="theme-color" content="#0b0b0b">
     <title>NAVØR | Loja</title>
+    <link rel="icon" href="../img/logo_navor_ok.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="../css/style.css">
+    <script>document.documentElement.classList.add("js");</script>
     <script defer src="../js/script.js"></script>
+    <script defer src="../js/agendamento.js"></script>
     <script defer src="../js/loja.js"></script>
 </head>
-<body>
+<body data-pagina="loja">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-seta" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+        <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></symbol>
+        <symbol id="i-wpp" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1-1.6-2-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-2z"/></symbol>
+        <symbol id="i-face" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+        <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+        <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+        <symbol id="i-pino" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-topo" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></symbol>
+    </svg>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="cabecalho" id="topo">
         <div class="limite barra">
-            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
-            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <a class="marca" href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Página inicial" width="64" height="64"></a>
             <nav class="navegacao" id="principal" aria-label="Principal">
-                <a href="index.html">Início</a>
-                <a href="sobre.html">Sobre nós</a>
-                <a href="equipe.html">Equipe</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="loja.html" aria-current="page">Loja</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="localizacao.html">Localização</a>
+                <ul class="menu-lista">
+                    <li><a class="nav-link" href="index.html">Início</a></li>
+                    <li class="suspenso">
+                        <button class="nav-link" type="button" aria-expanded="false" aria-controls="sub-navor">A NAVØR <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></button>
+                        <ul class="submenu" id="sub-navor">
+                            <li><a href="sobre.html"><span aria-hidden="true">S</span><strong>Sobre nós</strong><small>Nossa história e o que acreditamos</small></a></li>
+                            <li><a href="equipe.html"><span aria-hidden="true">E</span><strong>Equipe</strong><small>Conheça os barbeiros da casa</small></a></li>
+                            <li><a href="depoimentos.html"><span aria-hidden="true">D</span><strong>Depoimentos</strong><small>O que os clientes dizem</small></a></li>
+                        </ul>
+                    </li>
+                    <li class="suspenso">
+                        <button class="nav-link" type="button" aria-expanded="false" aria-controls="sub-servicos">Serviços <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></button>
+                        <ul class="submenu" id="sub-servicos">
+                            <li><a href="agendamento.html?servico=corte" data-agendar="corte"><span aria-hidden="true">01</span><strong>Corte de cabelo</strong><small>R$ 50 · 45 min</small></a></li>
+                            <li><a href="agendamento.html?servico=barba" data-agendar="barba"><span aria-hidden="true">02</span><strong>Design de barba</strong><small>R$ 40 · 30 min</small></a></li>
+                            <li><a href="agendamento.html?servico=corte-barba" data-agendar="corte-barba"><span aria-hidden="true">03</span><strong>Corte + barba</strong><small>R$ 80 · 75 min</small></a></li>
+                            <li><a href="agendamento.html?servico=tratamento" data-agendar="tratamento"><span aria-hidden="true">04</span><strong>Tratamento capilar</strong><small>R$ 60 · 40 min</small></a></li>
+                            <li><a href="agendamento.html?servico=estetica" data-agendar="estetica"><span aria-hidden="true">05</span><strong>Estética facial</strong><small>R$ 70 · 30 min</small></a></li>
+                        </ul>
+                    </li>
+                    <li><a class="nav-link" href="galeria.html">Galeria</a></li>
+                    <li><a class="nav-link" href="loja.html" aria-current="page">Loja</a></li>
+                    <li><a class="nav-link" href="localizacao.html">Localização</a></li>
+                </ul>
             </nav>
-            <a class="botao" href="agendamento.html">Agendar ↗</a>
+            <a class="botao botao-agendar" href="agendamento.html" data-agendar>Agendar <span class="seta" aria-hidden="true">↗</span></a>
+            <button class="hamburguer" type="button" aria-controls="principal" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
         </div>
     </header>
-    <main class="limite interna">
-        <header class="intro">
-            <h1>Loja</h1>
-            <p>Escolha produtos para cabelo e barba com retirada na barbearia.</p>
-        </header>
-        <div class="ferramentas"><div class="filtros" role="group" aria-label="Filtrar por categoria"><button aria-pressed="true">Todos</button><button aria-pressed="false">Cabelo</button><button aria-pressed="false">Barba</button><button aria-pressed="false">Kits</button></div><button class="secundario" id="sacola" aria-haspopup="dialog">Sacola (0)</button></div>
-        <div class="produtos">
-            <article data-grupo="Cabelo" data-preco="70">
+    <main id="conteudo">
+        <section class="pagina-topo" style="--foto: url(../img/foto_produtos.webp)">
+            <div class="limite">
+                <nav class="trilha entra" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span aria-current="page">Loja</span></nav>
+                <h1 class="entra" style="--atraso:.15s"><em>Loja</em> NAVØR</h1>
+                <p class="entra" style="--atraso:.3s">Produtos para cabelo e barba com retirada na barbearia.</p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="limite">
+                <div class="ferramentas revela"><div class="filtros" role="group" aria-label="Filtrar por categoria"><button type="button" aria-pressed="true">Todos</button><button type="button" aria-pressed="false">Cabelo</button><button type="button" aria-pressed="false">Barba</button><button type="button" aria-pressed="false">Kits</button></div><button type="button" class="secundario" id="sacola" aria-haspopup="dialog">Sacola <span class="contador">0</span></button></div>
+                <div class="produtos">
+            <article class="cartao" data-grupo="Cabelo" data-preco="70">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_pomada_modeladora.png"></div>
                 <small>Cabelo</small><h2>Fixação forte</h2><p>Pomada Plus Ultra para penteados estruturados e fios no lugar.</p>
                 <div class="preco"><strong>R$ 70,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Fixação forte">Comprar</button></div>
             </article>
-            <article data-grupo="Barba" data-preco="80">
+            <article class="cartao" data-grupo="Barba" data-preco="80">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_oleo.png"></div>
                 <small>Barba</small><h2>Óleo para barba</h2><p>Para amaciar os fios e facilitar o desembaraço da barba.</p>
                 <div class="preco"><strong>R$ 80,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Óleo para barba">Comprar</button></div>
             </article>
-            <article data-grupo="Kits" data-preco="155">
+            <article class="cartao" data-grupo="Kits" data-preco="155">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/kit-navor-1.png"></div>
                 <small>Kits</small><h2>Kit NAVØR 01</h2><p>Shampoo e condicionador para a rotina diária.</p>
                 <div class="preco"><strong>R$ 155,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit NAVØR 01">Comprar</button></div>
             </article>
-            <article data-grupo="Cabelo" data-preco="70">
+            <article class="cartao" data-grupo="Cabelo" data-preco="70">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
                 <small>Cabelo</small><h2>Efeito seco</h2><p>Pomada Plus Ultra para dar textura com acabamento fosco.</p>
                 <div class="preco"><strong>R$ 70,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Efeito seco">Comprar</button></div>
             </article>
-            <article data-grupo="Cabelo" data-preco="100">
+            <article class="cartao" data-grupo="Cabelo" data-preco="100">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_shampoo.png"></div>
                 <small>Cabelo</small><h2>Shampoo NAVØR</h2><p>Limpeza dos fios e do couro cabeludo antes da hidratação.</p>
                 <div class="preco"><strong>R$ 100,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Shampoo NAVØR">Comprar</button></div>
             </article>
-            <article data-grupo="Cabelo" data-preco="100">
+            <article class="cartao" data-grupo="Cabelo" data-preco="100">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_condicionador.png"></div>
                 <small>Cabelo</small><h2>Condicionador NAVØR</h2><p>Ajuda a desembaraçar e a suavizar os fios após a lavagem.</p>
                 <div class="preco"><strong>R$ 100,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Condicionador NAVØR">Comprar</button></div>
             </article>
-            <article data-grupo="Kits" data-preco="270" data-opcoes="Óleo para barba|Pomada de fixação forte|Pomada de efeito seco">
+            <article class="cartao" data-grupo="Kits" data-preco="270" data-opcoes="Óleo para barba|Pomada de fixação forte|Pomada de efeito seco">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/kit-navor-2.png"></div>
                 <small>Kits</small><h2>Kit NAVØR 02</h2><p>Shampoo e condicionador com óleo de barba ou pomada à sua escolha.</p>
                 <div class="preco"><strong>R$ 270,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit NAVØR 02">Comprar</button></div>
             </article>
-            <article data-grupo="Kits" data-preco="125">
+            <article class="cartao" data-grupo="Kits" data-preco="125">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_pomada_modeladora.png"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
                 <small>Kits</small><h2>Dupla de styling</h2><p>Alterne entre a fixação forte e o efeito seco das duas pomadas Plus Ultra.</p>
                 <div class="preco"><strong>R$ 125,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Dupla de styling">Comprar</button></div>
             </article>
-            <article data-grupo="Kits" data-preco="135">
+            <article class="cartao" data-grupo="Kits" data-preco="135">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_oleo.png"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
                 <small>Kits</small><h2>Kit Barba & Estilo</h2><p>Óleo para barba e pomada de efeito seco para um visual natural.</p>
                 <div class="preco"><strong>R$ 135,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit Barba & Estilo">Comprar</button></div>
             </article>
-            <article data-grupo="Barba" data-preco="140">
+            <article class="cartao" data-grupo="Barba" data-preco="140">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_oleo.png"><img loading="lazy" alt="" src="../img/produto_oleo.png"></div>
                 <small>Barba</small><h2>Dupla de óleos</h2><p>Dois frascos de óleo para deixar um em casa e levar o outro na viagem.</p>
                 <div class="preco"><strong>R$ 140,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Dupla de óleos">Comprar</button></div>
             </article>
-            <article data-grupo="Kits" data-preco="150">
+            <article class="cartao" data-grupo="Kits" data-preco="150">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_shampoo.png"><img loading="lazy" alt="" src="../img/produto_pomada_modeladora.png"></div>
                 <small>Kits</small><h2>Kit Corte Clássico</h2><p>Shampoo NAVØR e pomada de fixação forte para modelar o penteado.</p>
                 <div class="preco"><strong>R$ 150,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit Corte Clássico">Comprar</button></div>
             </article>
-            <article data-grupo="Kits" data-preco="225">
+            <article class="cartao" data-grupo="Kits" data-preco="225">
                 <div class="embalagem"><img loading="lazy" alt="" src="../img/produto_shampoo.png"><img loading="lazy" alt="" src="../img/produto_condicionador.png"><img loading="lazy" alt="" src="../img/produto_aspecto_seco.png"></div>
                 <small>Kits</small><h2>Kit Essencial</h2><p>Shampoo, condicionador e pomada de efeito seco para a rotina completa.</p>
                 <div class="preco"><strong>R$ 225,00</strong><button class="botao" aria-haspopup="dialog" aria-label="Comprar Kit Essencial">Comprar</button></div>
             </article>
         </div>
-        <dialog id="produto" aria-labelledby="titulo-produto">
-            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
-            <div id="imagem-produto"></div>
-            <h2 id="titulo-produto"></h2><p id="descricao-produto"></p>
-            <label hidden>Escolha o complemento<select id="variante"></select></label>
-            <div class="preco"><div class="controle"><button aria-label="Diminuir quantidade" id="menos">−</button><output id="quantidade">1</output><button aria-label="Aumentar quantidade" id="mais">+</button></div><strong id="subtotal"></strong></div>
-            <button class="botao" id="adicionar">Adicionar à sacola</button>
-        </dialog>
-        <dialog id="pedido" aria-labelledby="titulo-pedido">
-            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
-            <h2 id="titulo-pedido">Sua sacola</h2>
-            <div id="itens"></div>
-            <div class="preco"><span>Total</span><strong id="total"></strong></div>
-            <p>Retirada na Rua Caquito, 347. Esta compra é uma simulação, sem cobrança ou envio de pedido.</p>
-            <div class="botoes"><button data-fechar class="secundario">Continuar comprando</button><button class="botao" id="finalizar">Simular compra</button></div>
-        </dialog>
-        <dialog id="conclusao" aria-labelledby="titulo-conclusao">
-            <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
-            <p class="legenda">Loja NAVØR</p><h2 id="titulo-conclusao">Simulação concluída</h2><p></p><button class="botao" data-fechar>Voltar à loja</button>
-        </dialog>
+                <dialog id="produto" aria-labelledby="titulo-produto">
+                    <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+                    <div id="imagem-produto"></div>
+                    <h2 id="titulo-produto"></h2><p id="descricao-produto"></p>
+                    <label class="campo" hidden>Escolha o complemento<select id="variante"></select></label>
+                    <div class="preco"><div class="controle"><button type="button" aria-label="Diminuir quantidade" id="menos">−</button><output id="quantidade">1</output><button type="button" aria-label="Aumentar quantidade" id="mais">+</button></div><strong id="subtotal"></strong></div>
+                    <button type="button" class="botao" id="adicionar">Adicionar à sacola</button>
+                </dialog>
+                <dialog id="pedido" aria-labelledby="titulo-pedido">
+                    <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+                    <h2 id="titulo-pedido">Sua sacola</h2>
+                    <div id="itens"></div>
+                    <div class="preco"><span>Total</span><strong id="total"></strong></div>
+                    <p>Retirada na Rua Caquito, 347. Esta compra é uma simulação, sem cobrança ou envio de pedido.</p>
+                    <div class="botoes"><button type="button" data-fechar class="secundario">Continuar comprando</button><button type="button" class="botao" id="finalizar">Simular compra</button></div>
+                </dialog>
+                <dialog id="conclusao" aria-labelledby="titulo-conclusao">
+                    <button class="fechar" aria-label="Fechar" type="button" data-fechar>×</button>
+                    <p class="legenda">Loja NAVØR</p><h2 id="titulo-conclusao">Simulação concluída</h2><p></p><button type="button" class="botao" data-fechar>Voltar à loja</button>
+                </dialog>
+            </div>
+        </section>
     </main>
-    <footer id="contato" tabindex="-1">
-        <div class="limite">
-            <div class="rodape">
-                <div>
-                    <h2>Contato</h2>
-                    <p>WhatsApp · (11) 99999-8888</p>
-                    <small>Número demonstrativo</small>
-                </div>
-                <div>
-                    <h3>Onde estamos</h3>
-                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
-                    <a href="localizacao.html">Ver no mapa ↗</a>
-                </div>
-                <div>
-                    <h3>Planeje sua visita</h3>
-                    <a href="equipe.html">Conheça a equipe</a>
-                    <a href="agendamento.html">Agendar horário ↗</a>
+    <footer class="rodape" id="contato">
+        <div class="limite rodape-grade">
+            <div class="rodape-marca">
+                <img src="../img/logo_navor_ok.webp" alt="NAVØR" width="92" height="92" loading="lazy">
+                <p>Barbearia na Vila São Geraldo, em São Paulo. Corte, barba e cuidados com a pele com hora marcada e atendimento sem pressa.</p>
+                <div class="redes">
+                    <a href="#" data-ficticio="O Instagram @navor.barbearia" aria-label="Instagram da NAVØR"><svg class="icone" aria-hidden="true"><use href="#i-insta"/></svg></a>
+                    <a href="#" data-ficticio="O WhatsApp (11) 99999-8888" aria-label="WhatsApp da NAVØR"><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg></a>
+                    <a href="#" data-ficticio="A página /navorbarbearia" aria-label="Facebook da NAVØR"><svg class="icone" aria-hidden="true"><use href="#i-face"/></svg></a>
                 </div>
             </div>
-            <div class="creditos">
-                <small>© 2026 NAVØR Barber &amp; Lounge</small>
-                <a href="#topo">Voltar ao topo ↑</a>
+            <div>
+                <h3>Navegação</h3>
+                <nav class="rodape-links" aria-label="Rodapé">
+                    <a href="index.html">Início</a>
+                    <a href="sobre.html">Sobre nós</a>
+                    <a href="equipe.html">Equipe</a>
+                    <a href="galeria.html">Galeria</a>
+                    <a href="loja.html">Loja</a>
+                    <a href="depoimentos.html">Depoimentos</a>
+                    <a href="localizacao.html">Localização</a>
+                    <a href="agendamento.html" data-agendar>Agendar horário ↗</a>
+                </nav>
+            </div>
+            <div>
+                <h3>Fale com a gente</h3>
+                <ul class="contatos">
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg><div><small>WhatsApp</small><a href="#" data-ficticio="O WhatsApp (11) 99999-8888">(11) 99999-8888</a></div></li>
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg><div><small>Telefone</small><span>(11) 2345-6789</span></div></li>
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-insta"/></svg><div><small>Instagram</small><a href="#" data-ficticio="O Instagram @navor.barbearia">@navor.barbearia</a></div></li>
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg><div><small>E-mail</small><span>contato@navorbarbearia.com.br</span></div></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Horários</h3>
+                <ul class="horas">
+                    <li><span>Segunda a sexta</span><span>09h – 19h</span></li>
+                    <li><span>Sábado</span><span>09h – 17h</span></li>
+                    <li><span>Domingo</span><span>Fechado</span></li>
+                </ul>
+                <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP · CEP 03607-000</address>
             </div>
         </div>
+        <div class="limite creditos">
+            <p>© <span data-ano>2026</span> NAVØR Barbearia · Telefones, e-mail e redes sociais são fictícios (projeto acadêmico).</p>
+            <a href="#topo">Voltar ao topo ↑</a>
+        </div>
     </footer>
+    <div class="flutuantes">
+        <button class="subir" type="button" aria-label="Voltar ao topo"><svg class="icone" aria-hidden="true"><use href="#i-topo"/></svg></button>
+        <a class="flutuante-wpp" href="#" data-ficticio="O WhatsApp (11) 99999-8888" aria-label="Conversar no WhatsApp"><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg></a>
+    </div>
 </body>
 </html>

@@ -3,110 +3,304 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NAVØR Barbearia: corte, barba e estética facial em São Paulo, com agendamento online.">
+    <meta name="theme-color" content="#0b0b0b">
     <title>NAVØR | Início</title>
+    <link rel="icon" href="../img/logo_navor_ok.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="../css/style.css">
+    <script>document.documentElement.classList.add("js");</script>
     <script defer src="../js/script.js"></script>
+    <script defer src="../js/agendamento.js"></script>
 </head>
-<body>
+<body data-pagina="index">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-seta" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+        <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></symbol>
+        <symbol id="i-wpp" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1-1.6-2-1-1 .8a4 4 0 0 1-2.2-2.2l.8-1-1-2z"/></symbol>
+        <symbol id="i-face" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+        <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+        <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+        <symbol id="i-pino" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-topo" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></symbol>
+    </svg>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="cabecalho" id="topo">
         <div class="limite barra">
-            <a href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Início"></a>
-            <button hidden class="menu" aria-controls="principal" aria-expanded="false">Menu ☰</button>
+            <a class="marca" href="index.html"><img class="logo" src="../img/logo_navor_ok.webp" alt="NAVØR · Página inicial" width="64" height="64"></a>
             <nav class="navegacao" id="principal" aria-label="Principal">
-                <a href="index.html" aria-current="page">Início</a>
-                <a href="sobre.html">Sobre nós</a>
-                <a href="equipe.html">Equipe</a>
-                <a href="galeria.html">Galeria</a>
-                <a href="lounge.html">Lounge</a>
-                <a href="loja.html">Loja</a>
-                <a href="depoimentos.html">Depoimentos</a>
-                <a href="localizacao.html">Localização</a>
+                <ul class="menu-lista">
+                    <li><a class="nav-link" href="index.html" aria-current="page">Início</a></li>
+                    <li class="suspenso">
+                        <button class="nav-link" type="button" aria-expanded="false" aria-controls="sub-navor">A NAVØR <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></button>
+                        <ul class="submenu" id="sub-navor">
+                            <li><a href="sobre.html"><span aria-hidden="true">S</span><strong>Sobre nós</strong><small>Nossa história e o que acreditamos</small></a></li>
+                            <li><a href="equipe.html"><span aria-hidden="true">E</span><strong>Equipe</strong><small>Conheça os barbeiros da casa</small></a></li>
+                            <li><a href="depoimentos.html"><span aria-hidden="true">D</span><strong>Depoimentos</strong><small>O que os clientes dizem</small></a></li>
+                        </ul>
+                    </li>
+                    <li class="suspenso">
+                        <button class="nav-link" type="button" aria-expanded="false" aria-controls="sub-servicos">Serviços <svg class="icone" aria-hidden="true"><use href="#i-seta"/></svg></button>
+                        <ul class="submenu" id="sub-servicos">
+                            <li><a href="agendamento.html?servico=corte" data-agendar="corte"><span aria-hidden="true">01</span><strong>Corte de cabelo</strong><small>R$ 50 · 45 min</small></a></li>
+                            <li><a href="agendamento.html?servico=barba" data-agendar="barba"><span aria-hidden="true">02</span><strong>Design de barba</strong><small>R$ 40 · 30 min</small></a></li>
+                            <li><a href="agendamento.html?servico=corte-barba" data-agendar="corte-barba"><span aria-hidden="true">03</span><strong>Corte + barba</strong><small>R$ 80 · 75 min</small></a></li>
+                            <li><a href="agendamento.html?servico=tratamento" data-agendar="tratamento"><span aria-hidden="true">04</span><strong>Tratamento capilar</strong><small>R$ 60 · 40 min</small></a></li>
+                            <li><a href="agendamento.html?servico=estetica" data-agendar="estetica"><span aria-hidden="true">05</span><strong>Estética facial</strong><small>R$ 70 · 30 min</small></a></li>
+                        </ul>
+                    </li>
+                    <li><a class="nav-link" href="galeria.html">Galeria</a></li>
+                    <li><a class="nav-link" href="loja.html">Loja</a></li>
+                    <li><a class="nav-link" href="localizacao.html">Localização</a></li>
+                </ul>
             </nav>
-            <a class="botao" href="agendamento.html">Agendar ↗</a>
+            <a class="botao botao-agendar" href="agendamento.html" data-agendar>Agendar <span class="seta" aria-hidden="true">↗</span></a>
+            <button class="hamburguer" type="button" aria-controls="principal" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
         </div>
     </header>
-    <main>
+    <main id="conteudo">
         <section class="banner">
+            <div class="banner-fundo" aria-hidden="true"></div>
             <div class="limite">
-                <p class="legenda">Barber &amp; Lounge · São Paulo</p>
-                <h1>Seu estilo.<br><em>Nossa precisão.</em></h1>
-                <p class="descricao">Corte, barba e cuidados com a pele na Penha. Escolha seu serviço e aproveite uma bebida por conta da casa.</p>
-                <div class="botoes">
-                    <a class="botao" href="agendamento.html">Agendar horário <span aria-hidden="true">↗</span></a>
-                    <a class="secundario" href="sobre.html">Conheça a NAVØR</a>
+                <p class="legenda entra" style="--atraso:.1s">Barbearia · Vila São Geraldo · SP</p>
+                <h1><span class="palavra" style="--i:0">Seu</span> <span class="palavra" style="--i:1">estilo.</span> <br> <span class="palavra" style="--i:2"><em>Nossa</em></span> <span class="palavra" style="--i:3"><em>precisão.</em></span></h1>
+                <p class="descricao entra" style="--atraso:.9s">Corte, barba e cuidados com a pele em um ambiente climatizado, com profissionais especializados e horário marcado pelo site.</p>
+                <div class="botoes entra" style="--atraso:1.05s">
+                    <a class="botao" href="agendamento.html" data-agendar>Agendar meu horário <span class="seta" aria-hidden="true">↗</span></a>
+                    <a class="secundario" href="#servicos">Ver serviços e preços</a>
+                </div>
+            </div>
+            <a class="rolar" href="#numeros" aria-label="Rolar para baixo">Role</a>
+        </section>
+
+        <div class="limite">
+            <div class="numeros" id="numeros" data-grupo-anima>
+                <div><strong data-contar="4.9" data-casas="1">4,9</strong><span>nota média dos clientes</span></div>
+                <div><strong data-contar="2500" data-prefixo="+">+2.500</strong><span>cortes realizados</span></div>
+                <div><strong data-contar="4">4</strong><span>barbeiros especialistas</span></div>
+                <div><strong data-contar="5">5</strong><span>serviços para você</span></div>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="limite">
+                <div class="titulo-secao centro revela">
+                    <p class="legenda">Por que a NAVØR</p>
+                    <h2>Cuidado em <em>cada detalhe</em></h2>
+                </div>
+                <div class="diferenciais" data-grupo-anima>
+                    <article class="cartao"><img src="../img/logo_atendimento.webp" alt="" width="78" height="78" loading="lazy"><h3>Atendimento personalizado</h3><p>Ouvimos sua referência antes de começar e indicamos o que combina com você.</p></article>
+                    <article class="cartao"><img src="../img/logo_profissionais_especializado.webp" alt="" width="78" height="78" loading="lazy"><h3>Profissionais especializados</h3><p>Barbeiros com experiência em cortes clássicos, degradê e barba.</p></article>
+                    <article class="cartao"><img src="../img/logo_climatizado.webp" alt="" width="78" height="78" loading="lazy"><h3>Ambiente climatizado</h3><p>Conforto o ano todo, com Wi-Fi e poltronas para esperar sem pressa.</p></article>
+                    <article class="cartao"><img src="../img/logo_produtos.webp" alt="" width="78" height="78" loading="lazy"><h3>Produtos de qualidade</h3><p>Linha própria de pomadas, óleos e shampoos à venda na loja.</p></article>
                 </div>
             </div>
         </section>
-        <section class="limite servicos">
-            <p class="legenda">Serviços</p>
-            <h2>Na cadeira da NAVØR</h2>
-            <div class="opcoes">
-                <a href="agendamento.html?servico=corte">
-                    <small>01</small>
-                    <h3>Corte de cabelo</h3>
-                    <p>Do social ao degradê, com acabamento pensado para o seu tipo de fio.</p>
-                    <span aria-hidden="true">↗</span>
-                </a>
-                <a href="agendamento.html?servico=barba">
-                    <small>02</small>
-                    <h3>Barba</h3>
-                    <p>Definição do contorno e ajuste do volume para acompanhar o desenho do rosto.</p>
-                    <span aria-hidden="true">↗</span>
-                </a>
-                <a href="agendamento.html?servico=corte-barba">
-                    <small>03</small>
-                    <h3>Corte + barba</h3>
-                    <p>Cabelo e barba na mesma visita, com uma transição suave nas costeletas.</p>
-                    <span aria-hidden="true">↗</span>
-                </a>
-                <a href="agendamento.html?servico=tratamento">
-                    <small>04</small>
-                    <h3>Tratamento capilar</h3>
-                    <p>Cuidados com a textura e a hidratação dos fios.</p>
-                    <span aria-hidden="true">↗</span>
-                </a>
-                <a href="agendamento.html?servico=estetica">
-                    <small>05</small>
-                    <h3>Estética facial</h3>
-                    <p>Uma sessão dedicada à pele do rosto e à região da barba.</p>
-                    <span aria-hidden="true">↗</span>
-                </a>
+
+        <div class="separador"></div>
+
+        <section class="secao escura" id="servicos">
+            <div class="limite">
+                <div class="titulo-secao revela">
+                    <p class="legenda">Serviços e preços</p>
+                    <h2>Escolha, clique e <em>agende</em></h2>
+                    <p>Os valores são ilustrativos. Clique em “Agendar” e o serviço já vem selecionado.</p>
+                </div>
+                <div class="servicos-grade" data-grupo-anima>
+                    <article class="cartao servico">
+                        <span class="numero" aria-hidden="true">01</span>
+                        <h3>Corte de cabelo</h3>
+                        <p>Do social ao degradê, com acabamento pensado para o seu tipo de fio.</p>
+                        <div class="meta">
+                            <div><strong>R$ 50</strong><small>45 min</small></div>
+                            <a class="botao pequeno" href="agendamento.html?servico=corte" data-agendar="corte" aria-label="Agendar Corte de cabelo">Agendar</a>
+                        </div>
+                    </article>
+                    <article class="cartao servico">
+                        <span class="numero" aria-hidden="true">02</span>
+                        <h3>Design de barba</h3>
+                        <p>Contorno definido, volume ajustado e toalha quente para finalizar.</p>
+                        <div class="meta">
+                            <div><strong>R$ 40</strong><small>30 min</small></div>
+                            <a class="botao pequeno" href="agendamento.html?servico=barba" data-agendar="barba" aria-label="Agendar Design de barba">Agendar</a>
+                        </div>
+                    </article>
+                    <article class="cartao servico destaque">
+                        <span class="selo">Mais pedido</span><span class="numero" aria-hidden="true">03</span>
+                        <h3>Corte + barba</h3>
+                        <p>Cabelo e barba na mesma visita, com transição suave nas costeletas.</p>
+                        <div class="meta">
+                            <div><strong>R$ 80</strong><small>75 min</small></div>
+                            <a class="botao pequeno" href="agendamento.html?servico=corte-barba" data-agendar="corte-barba" aria-label="Agendar Corte + barba">Agendar</a>
+                        </div>
+                    </article>
+                    <article class="cartao servico">
+                        <span class="numero" aria-hidden="true">04</span>
+                        <h3>Tratamento capilar</h3>
+                        <p>Avaliação dos fios, lavagem e hidratação de acordo com a textura.</p>
+                        <div class="meta">
+                            <div><strong>R$ 60</strong><small>40 min</small></div>
+                            <a class="botao pequeno" href="agendamento.html?servico=tratamento" data-agendar="tratamento" aria-label="Agendar Tratamento capilar">Agendar</a>
+                        </div>
+                    </article>
+                    <article class="cartao servico">
+                        <span class="numero" aria-hidden="true">05</span>
+                        <h3>Estética facial</h3>
+                        <p>Limpeza e hidratação da pele do rosto e da região da barba.</p>
+                        <div class="meta">
+                            <div><strong>R$ 70</strong><small>30 min</small></div>
+                            <a class="botao pequeno" href="agendamento.html?servico=estetica" data-agendar="estetica" aria-label="Agendar Estética facial">Agendar</a>
+                        </div>
+                    </article>
+                    <article class="cartao servico">
+                        <span class="numero" aria-hidden="true">+</span>
+                        <h3>Não sabe qual escolher?</h3>
+                        <p>Abra o agendamento, marque “Quero orientação de estilo” e o barbeiro te ajuda a decidir na cadeira.</p>
+                        <div class="meta">
+                            <div><strong>Grátis</strong><small>consultoria rápida</small></div>
+                            <a class="secundario pequeno" href="agendamento.html" data-agendar>Começar</a>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
-        <section class="visita limite">
-            <img src="../img/navor_experiencia.webp" loading="lazy" alt="Poltronas e iluminação do lounge da NAVØR">
-            <div>
-                <p class="legenda">Antes do corte</p>
-                <h2>Chegue sem pressa</h2>
-                <p>Enquanto espera, escolha um café expresso, folheie um livro ou aproveite o Wi-Fi do lounge. Se tiver uma referência de corte, mostre ao seu barbeiro antes de começar.</p>
-                <a href="lounge.html">Conheça o lounge →</a>
+
+        <section class="secao">
+            <div class="limite dupla">
+                <div class="moldura revela esquerda">
+                    <img src="../img/barbeiros_cortando.webp" alt="Barbeiros da NAVØR atendendo clientes no salão" loading="lazy">
+                    <div class="etiqueta"><strong>2026</strong><span>ano de fundação</span></div>
+                </div>
+                <div class="texto revela direita">
+                    <p class="legenda">Sobre nós</p>
+                    <h2>Uma barbearia feita <em>para você</em></h2>
+                    <p>A NAVØR nasceu na Vila São Geraldo para unir técnica e atendimento atencioso. Aqui, cada corte começa com uma conversa.</p>
+                    <ul class="lista-check">
+                        <li>Horário marcado: você chega e já é atendido</li>
+                        <li>Valores claros antes de sentar na cadeira</li>
+                        <li>Dicas para manter o visual em casa</li>
+                    </ul>
+                    <div class="botoes">
+                        <a class="secundario" href="sobre.html">Conheça nossa história</a>
+                        <a class="link-seta" href="equipe.html">Ver a equipe</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao escura">
+            <div class="limite">
+                <div class="titulo-secao revela">
+                    <p class="legenda">Galeria</p>
+                    <h2>Por dentro da <em>NAVØR</em></h2>
+                </div>
+                <div class="vitrine revela zoom">
+                    <a href="galeria.html"><img src="../img/navor_fundo.webp" alt="" loading="lazy"><span>O salão</span></a>
+                    <a href="galeria.html"><img src="../img/foto_corte_2.webp" alt="" loading="lazy"><span>Desenho da barba</span></a>
+                    <a href="galeria.html"><img src="../img/navor_atendimento_pele_preta.webp" alt="" loading="lazy"><span>Atendimento</span></a>
+                    <a href="galeria.html"><img src="../img/foto_produtos.webp" alt="" loading="lazy"><span>Finalização</span></a>
+                    <a href="galeria.html"><img src="../img/navor_atendimento_pele_branca.webp" alt="" loading="lazy"><span>Ver galeria completa →</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="limite">
+                <div class="titulo-secao centro revela">
+                    <p class="legenda">Depoimentos</p>
+                    <h2>Quem senta na cadeira, <em>volta</em></h2>
+                </div>
+                <div class="depoimentos" data-grupo-anima>
+                    <article class="cartao depoimento">
+                        <div class="estrelas" aria-label="Nota 5 de 5">★★★★★</div>
+                        <h3>Recomendo a todos.</h3>
+                        <p>Melhor barbearia masculina da região. Não há o que dizer contra o espaço, o serviço e muito menos sobre os profissionais!</p>
+                        <div class="autor"><b aria-hidden="true">LD</b><span>Leonardo Dantas<small>Cliente há 1 ano</small></span></div>
+                    </article>
+                    <article class="cartao depoimento">
+                        <div class="estrelas" aria-label="Nota 5 de 5">★★★★★</div>
+                        <h3>Atendimento incrível!</h3>
+                        <p>A atenção e o cuidado fizeram a diferença: fiquei tranquilo durante todo o procedimento e o resultado ficou excelente. Adeus, gilete!</p>
+                        <div class="autor"><b aria-hidden="true">AO</b><span>André Oliveira<small>Design de barba</small></span></div>
+                    </article>
+                    <article class="cartao depoimento">
+                        <div class="estrelas" aria-label="Nota 5 de 5">★★★★★</div>
+                        <h3>Profissionais zelosos.</h3>
+                        <p>Ambiente acolhedor, serviço impecável e uma cordialidade sem igual. Profissionais extremamente cuidadosos. Recomendo a NAVØR.</p>
+                        <div class="autor"><b aria-hidden="true">JV</b><span>Jorge Vagner<small>Corte + barba</small></span></div>
+                    </article>
+                </div>
+                <p style="text-align:center;margin-top:2.5rem" class="revela"><a class="link-seta" href="depoimentos.html">Ler todos os depoimentos</a></p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="limite">
+                <div class="chamada revela zoom">
+                    <p class="legenda">Agende agora</p>
+                    <h2>Pronto para o <em>próximo corte?</em></h2>
+                    <p>Escolha o serviço, o dia e o horário em menos de um minuto. Sem ligação, sem espera.</p>
+                    <div class="botoes">
+                        <a class="botao" href="agendamento.html" data-agendar>Agendar horário <span class="seta" aria-hidden="true">↗</span></a>
+                        <a class="secundario" href="#" data-ficticio="O WhatsApp (11) 99999-8888"><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg> Chamar no WhatsApp</a>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
-    <footer id="contato" tabindex="-1">
-        <div class="limite">
-            <div class="rodape">
-                <div>
-                    <h2>Contato</h2>
-                    <p>WhatsApp · (11) 99999-8888</p>
-                    <small>Número demonstrativo</small>
-                </div>
-                <div>
-                    <h3>Onde estamos</h3>
-                    <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP</address>
-                    <a href="localizacao.html">Ver no mapa ↗</a>
-                </div>
-                <div>
-                    <h3>Planeje sua visita</h3>
-                    <a href="equipe.html">Conheça a equipe</a>
-                    <a href="agendamento.html">Agendar horário ↗</a>
+    <footer class="rodape" id="contato">
+        <div class="limite rodape-grade">
+            <div class="rodape-marca">
+                <img src="../img/logo_navor_ok.webp" alt="NAVØR" width="92" height="92" loading="lazy">
+                <p>Barbearia na Vila São Geraldo, em São Paulo. Corte, barba e cuidados com a pele com hora marcada e atendimento sem pressa.</p>
+                <div class="redes">
+                    <a href="#" data-ficticio="O Instagram @navor.barbearia" aria-label="Instagram da NAVØR"><svg class="icone" aria-hidden="true"><use href="#i-insta"/></svg></a>
+                    <a href="#" data-ficticio="O WhatsApp (11) 99999-8888" aria-label="WhatsApp da NAVØR"><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg></a>
+                    <a href="#" data-ficticio="A página /navorbarbearia" aria-label="Facebook da NAVØR"><svg class="icone" aria-hidden="true"><use href="#i-face"/></svg></a>
                 </div>
             </div>
-            <div class="creditos">
-                <small>© 2026 NAVØR Barber &amp; Lounge</small>
-                <a href="#topo">Voltar ao topo ↑</a>
+            <div>
+                <h3>Navegação</h3>
+                <nav class="rodape-links" aria-label="Rodapé">
+                    <a href="index.html">Início</a>
+                    <a href="sobre.html">Sobre nós</a>
+                    <a href="equipe.html">Equipe</a>
+                    <a href="galeria.html">Galeria</a>
+                    <a href="loja.html">Loja</a>
+                    <a href="depoimentos.html">Depoimentos</a>
+                    <a href="localizacao.html">Localização</a>
+                    <a href="agendamento.html" data-agendar>Agendar horário ↗</a>
+                </nav>
+            </div>
+            <div>
+                <h3>Fale com a gente</h3>
+                <ul class="contatos">
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg><div><small>WhatsApp</small><a href="#" data-ficticio="O WhatsApp (11) 99999-8888">(11) 99999-8888</a></div></li>
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg><div><small>Telefone</small><span>(11) 2345-6789</span></div></li>
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-insta"/></svg><div><small>Instagram</small><a href="#" data-ficticio="O Instagram @navor.barbearia">@navor.barbearia</a></div></li>
+                    <li><svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg><div><small>E-mail</small><span>contato@navorbarbearia.com.br</span></div></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Horários</h3>
+                <ul class="horas">
+                    <li><span>Segunda a sexta</span><span>09h – 19h</span></li>
+                    <li><span>Sábado</span><span>09h – 17h</span></li>
+                    <li><span>Domingo</span><span>Fechado</span></li>
+                </ul>
+                <address>Rua Caquito, 347 · Vila São Geraldo<br>São Paulo – SP · CEP 03607-000</address>
             </div>
         </div>
+        <div class="limite creditos">
+            <p>© <span data-ano>2026</span> NAVØR Barbearia · Telefones, e-mail e redes sociais são fictícios (projeto acadêmico).</p>
+            <a href="#topo">Voltar ao topo ↑</a>
+        </div>
     </footer>
+    <div class="flutuantes">
+        <button class="subir" type="button" aria-label="Voltar ao topo"><svg class="icone" aria-hidden="true"><use href="#i-topo"/></svg></button>
+        <a class="flutuante-wpp" href="#" data-ficticio="O WhatsApp (11) 99999-8888" aria-label="Conversar no WhatsApp"><svg class="icone" aria-hidden="true"><use href="#i-wpp"/></svg></a>
+    </div>
 </body>
 </html>

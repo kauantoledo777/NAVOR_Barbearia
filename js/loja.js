@@ -42,7 +42,10 @@ porId("adicionar").onclick = () => {
     sacola.set(nome, { preco: selecionado.preco, quantidade: anterior + quantidade });
     atualizarSacola();
     produto.close();
-    pedido.showModal();
+    porId("sacola").classList.remove("pulou");
+    void porId("sacola").offsetWidth;
+    porId("sacola").classList.add("pulou");
+    avisar(quantidade + " × " + nome + " adicionado à sacola.");
 };
 
 function atualizarSacola() {
@@ -69,7 +72,10 @@ function atualizarSacola() {
         unidades += item.quantidade;
     }
     if (!unidades) itens.textContent = "Sua sacola está vazia.";
-    porId("sacola").textContent = "Sacola (" + unidades + ")";
+    const botaoSacola = porId("sacola");
+    botaoSacola.innerHTML = 'Sacola <span class="contador"></span>';
+    botaoSacola.querySelector(".contador").textContent = unidades;
+    botaoSacola.setAttribute("aria-label", "Abrir sacola com " + unidades + (unidades === 1 ? " item" : " itens"));
     porId("total").textContent = moeda.format(total);
     porId("finalizar").disabled = !unidades;
 }
