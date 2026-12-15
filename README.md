@@ -59,19 +59,6 @@ NAVOR_Barbearia/
 ├── docs/    → diários de bordo (semanas 1 a 5) e relatório de orçamento
 └── README.md
 ```
-
----
-
-## Equipe
-
-| Integrantes | Papel |
-|---|---|
-| Enzo, Kauan e Matheus | Desenvolvimento Front-End |
-| Erisclécio | Arquiteto da informação |
-| Guilherme Carlos e Pamela | Sugestões de melhoria semântica |
-| Daniel | Sugestões de acessibilidade |
-| Gabriel e Guilherme Elder | Relatório de orçamento de hospedagem |
-
 ---
 
 ## Documentação
